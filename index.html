@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistente IA Líder Distribuidora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#topo">
+                <i class="fa-solid fa-rocket me-2"></i>Assistente IA Líder
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#objetivo">Visão Geral</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#casos-uso">Casos de Uso</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#arquitetura">Arquitetura</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#seguranca">Segurança</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#integracoes">Integrações</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#roadmap">Roadmap</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main id="topo">
+        <section class="hero-banner d-flex align-items-center">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <span class="badge bg-gradient-primary text-uppercase mb-3">Assistente IA da Líder Distribuidora</span>
+                        <h1 class="display-5 fw-bold mb-3">Automação inteligente para acelerar atendimento, vendas e operações.</h1>
+                        <p class="lead mb-4">Um copiloto privado, integrado e seguro que resolve demandas de ponta a ponta com velocidade e precisão.</p>
+                        <div class="d-flex flex-column flex-md-row gap-3">
+                            <a class="btn btn-primary btn-lg" href="#entregaveis">Ver entregáveis</a>
+                            <a class="btn btn-outline-light btn-lg" href="#metrica">Metas de sucesso</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 mt-5 mt-lg-0">
+                        <div class="hero-card p-4">
+                            <h2 class="h5 text-uppercase text-muted">Destaques</h2>
+                            <ul class="list-unstyled mb-0">
+                                <li><i class="fa-solid fa-check text-success me-2"></i>Resolução no primeiro contato &gt; 70%</li>
+                                <li><i class="fa-solid fa-check text-success me-2"></i>Tempo médio &lt; 2s para consultas simples</li>
+                                <li><i class="fa-solid fa-check text-success me-2"></i>Precisão factual &gt; 95% com RAG</li>
+                                <li><i class="fa-solid fa-check text-success me-2"></i>Satisfação interna &gt; 4/5</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="objetivo" class="section-padding bg-light">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Objetivo</h2>
+                        <p class="mb-3">Criar um assistente inteligente, privado e totalmente integrado aos fluxos da Líder Distribuidora para resolver tarefas de ponta a ponta com segurança, velocidade e consistência operacional.</p>
+                        <p class="mb-4">O projeto busca superar o desempenho de chatbots genéricos ao combinar orquestração de ferramentas, recuperação de conhecimento interno e observabilidade contínua.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="card shadow-sm h-100">
+                            <div class="card-body">
+                                <h3 class="h5 mb-3">Pilares estratégicos</h3>
+                                <div class="row g-3">
+                                    <div class="col-sm-6">
+                                        <div class="pill-card">
+                                            <i class="fa-solid fa-bolt"></i>
+                                            <h4>Velocidade</h4>
+                                            <p>Respostas imediatas com automações confiáveis.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="pill-card">
+                                            <i class="fa-solid fa-shield"></i>
+                                            <h4>Segurança</h4>
+                                            <p>Governança, LGPD e trilhas de auditoria completas.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="pill-card">
+                                            <i class="fa-solid fa-people-group"></i>
+                                            <h4>Experiência</h4>
+                                            <p>Tom profissional e aderência às políticas da marca.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="pill-card">
+                                            <i class="fa-solid fa-gears"></i>
+                                            <h4>Integração</h4>
+                                            <p>Conexão com ERP, CRM, planilhas e canais de atendimento.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="metrica" class="section-padding">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col">
+                        <h2 class="section-title">Métricas de sucesso</h2>
+                        <p class="text-muted">Indicadores para monitorar impacto e garantir evolução contínua.</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-3">
+                        <div class="metric-card">
+                            <span class="metric-value">&gt;70%</span>
+                            <h3>Resolução no primeiro contato</h3>
+                            <p>Fluxos completos e automações confiáveis.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="metric-card">
+                            <span class="metric-value">&lt;2s</span>
+                            <h3>Tempo médio de resposta</h3>
+                            <p>Consultas diretas sem integrações externas.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="metric-card">
+                            <span class="metric-value">&gt;95%</span>
+                            <h3>Precisão factual</h3>
+                            <p>Recuperação de conhecimento com RAG auditável.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="metric-card">
+                            <span class="metric-value">&gt;4/5</span>
+                            <h3>Satisfação interna</h3>
+                            <p>Avaliação contínua dos times usuários.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="casos-uso" class="section-padding bg-light">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col">
+                        <h2 class="section-title">Principais casos de uso</h2>
+                        <p class="text-muted">Cobertura multicanal para áreas estratégicas da Líder.</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="case-card h-100">
+                            <i class="fa-solid fa-headset"></i>
+                            <h3>Atendimento</h3>
+                            <p>Suporte B2B e B2C com políticas comerciais, prazos, produtos e pedidos.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="case-card h-100">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <h3>Time comercial</h3>
+                            <p>Consulta de estoque e preços, status de pedidos, geração de orçamentos e PDFs.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="case-card h-100">
+                            <i class="fa-solid fa-truck"></i>
+                            <h3>Operações &amp; logística</h3>
+                            <p>Rastreio, agendamentos de entrega e alertas proativos para clientes.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="case-card h-100">
+                            <i class="fa-solid fa-bullhorn"></i>
+                            <h3>Marketing</h3>
+                            <p>Geração de legendas, calendários de posts e alinhamento com identidade da marca.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="case-card h-100">
+                            <i class="fa-solid fa-users-gear"></i>
+                            <h3>RH &amp; comunicação interna</h3>
+                            <p>FAQs, políticas e automação de fluxos de solicitações internas.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="case-card h-100">
+                            <i class="fa-solid fa-clipboard-check"></i>
+                            <h3>Compliance &amp; qualidade</h3>
+                            <p>Checklists, registros de não conformidades e auditorias.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="case-card h-100">
+                            <i class="fa-solid fa-person-running"></i>
+                            <h3>Corrida Solidária</h3>
+                            <p>Inscrições, dúvidas frequentes, validação de pagamentos e relatórios.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="case-card h-100">
+                            <i class="fa-solid fa-computer"></i>
+                            <h3>TI</h3>
+                            <p>Suporte a sistemas internos e roteamento inteligente de demandas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="arquitetura" class="section-padding">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Arquitetura de alto nível</h2>
+                        <p class="mb-4">A solução combina interface web e WhatsApp com um orquestrador inteligente que decide entre geração de texto, recuperação de conhecimento e execução de integrações.</p>
+                        <ul class="list-check">
+                            <li>Interface web e WhatsApp Business com autenticação.</li>
+                            <li>Orquestrador com suporte a ferramentas e roteamento por intenção.</li>
+                            <li>LLMs com fallback e modelos menores para classificação.</li>
+                            <li>RAG com base vetorial atualizada quase em tempo real.</li>
+                            <li>Observabilidade com métricas, auditoria e replays.</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="architecture-card">
+                            <h3 class="h6 text-uppercase text-muted">Componentes sugeridos</h3>
+                            <div class="row g-4">
+                                <div class="col-sm-6">
+                                    <h4><i class="fa-solid fa-network-wired me-2"></i>Gateway API</h4>
+                                    <p>Autenticação por conta e função.</p>
+                                </div>
+                                <div class="col-sm-6">
+                                    <h4><i class="fa-solid fa-server me-2"></i>Orquestrador</h4>
+                                    <p>Python ou Node com ferramentas e filas Redis.</p>
+                                </div>
+                                <div class="col-sm-6">
+                                    <h4><i class="fa-solid fa-database me-2"></i>PostgreSQL</h4>
+                                    <p>Dados transacionais e catálogo de pedidos.</p>
+                                </div>
+                                <div class="col-sm-6">
+                                    <h4><i class="fa-solid fa-clone me-2"></i>Base vetorial</h4>
+                                    <p>pgvector ou Qdrant para recuperação semântica.</p>
+                                </div>
+                                <div class="col-sm-6">
+                                    <h4><i class="fa-solid fa-folder-tree me-2"></i>Storage</h4>
+                                    <p>Documentos no Google Drive corporativo ou S3.</p>
+                                </div>
+                                <div class="col-sm-6">
+                                    <h4><i class="fa-solid fa-gauge-high me-2"></i>Painel</h4>
+                                    <p>Curadoria de conteúdos e testes A/B.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="seguranca" class="section-padding bg-light">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Segurança e LGPD</h2>
+                        <p>Governança robusta para proteger dados sensíveis e garantir conformidade.</p>
+                        <ul class="list-check">
+                            <li>Autenticação e autorização por perfis da Líder.</li>
+                            <li>Criptografia em repouso e em trânsito em todos os serviços.</li>
+                            <li>Trilhas de auditoria completas com consultas, fontes e respostas.</li>
+                            <li>Retenção e descarte de logs conforme política de privacidade.</li>
+                            <li>Fontes RAG catalogadas com tags de confidencialidade.</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="card shadow-sm">
+                            <div class="card-body">
+                                <h3 class="h5 mb-3">Guardrails essenciais</h3>
+                                <ul class="list-unstyled mb-0">
+                                    <li><i class="fa-solid fa-lock me-2 text-primary"></i>Bloqueio de ações destrutivas sem confirmação dupla.</li>
+                                    <li><i class="fa-solid fa-user-shield me-2 text-primary"></i>Mascaramento de dados sensíveis.</li>
+                                    <li><i class="fa-solid fa-arrows-split-up-and-left me-2 text-primary"></i>Limite de contexto para evitar vazamentos.</li>
+                                    <li><i class="fa-solid fa-circle-exclamation me-2 text-primary"></i>Detecção de intenções fora do escopo com resposta segura.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="integracoes" class="section-padding">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col">
+                        <h2 class="section-title">Integrações prioritárias</h2>
+                        <p class="text-muted">Conexões-chave para experiências completas e automações.</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="integration-card">
+                            <h3><i class="fa-brands fa-whatsapp me-2 text-success"></i>WhatsApp Business</h3>
+                            <p>Atendimento ao cliente, notificações e envio de orçamentos.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="integration-card">
+                            <h3><i class="fa-solid fa-envelope me-2"></i>E-mail corporativo</h3>
+                            <p>Envio de propostas, relatórios e confirmações automáticas.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="integration-card">
+                            <h3><i class="fa-solid fa-globe me-2"></i>Site institucional</h3>
+                            <p>Widget de chat hospedado na Locaweb para suporte imediato.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="integration-card">
+                            <h3><i class="fa-solid fa-cash-register me-2"></i>ERP / sistema de gestão</h3>
+                            <p>Preços, estoque, pedidos, notas fiscais e conciliação.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="integration-card">
+                            <h3><i class="fa-brands fa-google-drive me-2"></i>Google Drive &amp; Sheets</h3>
+                            <p>Planilhas e documentos operacionais atualizados em tempo real.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="integration-card">
+                            <h3><i class="fa-brands fa-google me-2"></i>Google Calendar</h3>
+                            <p>Eventos internos, cronogramas e agenda da Corrida Solidária.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding bg-light">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Modelos e embeddings</h2>
+                        <p>Combinação de LLMs de alta qualidade com modelos especializados para classificação e roteamento.</p>
+                        <ul class="list-check">
+                            <li>LLM principal com janela de contexto ampla e fallback.</li>
+                            <li>Modelo secundário leve para identificação de intenção.</li>
+                            <li>Embeddings multilíngues otimizados para português brasileiro.</li>
+                            <li>Prompt de sistema em português com tom profissional e limites claros.</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="knowledge-card">
+                            <h3 class="h5 text-uppercase text-muted">Banco de conhecimento RAG</h3>
+                            <ul>
+                                <li>Documentos oficiais da marca e guias de estilo.</li>
+                                <li>Catálogos de produtos e tabelas de preço por cliente.</li>
+                                <li>Políticas comerciais e de logística.</li>
+                                <li>FAQs internas, manuais e materiais da Corrida Solidária.</li>
+                            </ul>
+                            <h4 class="mt-4 h6 text-uppercase text-muted">Política de ingestão</h4>
+                            <ul>
+                                <li>Upload controlado por perfis autorizados.</li>
+                                <li>Versionamento e metadados de validade.</li>
+                                <li>Indexação automática com extração de tabelas e imagens.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" id="fluxos">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col">
+                        <h2 class="section-title">Fluxos de ponta a ponta</h2>
+                        <p class="text-muted">Exemplos de jornadas automatizadas pelo assistente.</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="flow-card h-100">
+                            <h3 class="h5">Atendimento de pedido B2B</h3>
+                            <ol>
+                                <li>Cliente consulta preço e disponibilidade.</li>
+                                <li>Identificação da empresa e tabela de preço adequada.</li>
+                                <li>RAG recupera políticas comerciais e prazos.</li>
+                                <li>Integração consulta estoque e valores atualizados.</li>
+                                <li>Assistente retorna opções e gera orçamento em PDF.</li>
+                                <li>Registro no CRM e envio por e-mail e WhatsApp.</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="flow-card h-100">
+                            <h3 class="h5">Inscrição Corrida Solidária</h3>
+                            <ol>
+                                <li>Usuário tira dúvidas sobre kits e valores.</li>
+                                <li>Assistente responde com informações oficiais e link.</li>
+                                <li>Validação de pagamento e conciliação do comprovante.</li>
+                                <li>Atualização da planilha de inscritos.</li>
+                                <li>Envio de confirmação automática ao participante.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding bg-light" id="qualidade">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="section-title">Qualidade e avaliação contínua</h2>
+                        <p>Monitoramento constante para garantir precisão, utilidade e segurança.</p>
+                        <ul class="list-check">
+                            <li>Testes automatizados com 100-200 perguntas reais por área.</li>
+                            <li>Avaliação automática de precisão, utilidade e citabilidade.</li>
+                            <li>Revisão humana semanal de conversas críticas.</li>
+                            <li>Red teaming interno focado em segurança e vieses.</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="card shadow-sm">
+                            <div class="card-body">
+                                <h3 class="h5 mb-3">Persona e estilo</h3>
+                                <ul class="list-unstyled mb-0">
+                                    <li><i class="fa-solid fa-circle-dot me-2 text-primary"></i>Tom profissional, claro e cordial.</li>
+                                    <li><i class="fa-solid fa-circle-dot me-2 text-primary"></i>Português brasileiro com variações regionais.</li>
+                                    <li><i class="fa-solid fa-circle-dot me-2 text-primary"></i>Uso de fontes quando responder com dados internos.</li>
+                                    <li><i class="fa-solid fa-circle-dot me-2 text-primary"></i>Prompt de sistema orientado a confirmações e proteção de dados.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" id="roadmap">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col">
+                        <h2 class="section-title">Plano de implantação</h2>
+                        <p class="text-muted">Quatro semanas para sair do protótipo ao go-live controlado.</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-3">
+                        <div class="roadmap-card">
+                            <span class="stage">Semana 1</span>
+                            <h3>Descoberta e protótipo</h3>
+                            <ul>
+                                <li>Requisitos detalhados por área.</li>
+                                <li>Mapeamento de integrações prioritárias.</li>
+                                <li>Protótipo funcional com RAG inicial.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="roadmap-card">
+                            <span class="stage">Semana 2</span>
+                            <h3>Integrações críticas</h3>
+                            <ul>
+                                <li>Conexão com ERP e WhatsApp Business.</li>
+                                <li>Painel administrativo MVP.</li>
+                                <li>Definição inicial de guardrails.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="roadmap-card">
+                            <span class="stage">Semana 3</span>
+                            <h3>Testes e ajustes</h3>
+                            <ul>
+                                <li>Pilotos com usuários-chave.</li>
+                                <li>Roteamento refinado por intenção.</li>
+                                <li>Playbooks e conjunto de avaliação.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="roadmap-card">
+                            <span class="stage">Semana 4</span>
+                            <h3>Go-live controlado</h3>
+                            <ul>
+                                <li>Grupos pilotos monitorados.</li>
+                                <li>Plano de comunicação e treinamento.</li>
+                                <li>Monitoramento intensivo e feedback.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding bg-light" id="custos">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col">
+                        <h2 class="section-title">Custos estimados mensais</h2>
+                        <p class="text-muted">Preparar orçamento com cenários conservador, equilibrado e expansivo.</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="cost-card h-100">
+                            <h3>Infraestrutura</h3>
+                            <p>Nuvem, banco relacional, base vetorial e armazenamento seguro.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="cost-card h-100">
+                            <h3>Modelos de linguagem</h3>
+                            <p>Custos por uso com provedores selecionados e fallback.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="cost-card h-100">
+                            <h3>Canais e operação</h3>
+                            <p>WhatsApp Business, e-mail transacional e time de evolução.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" id="entregaveis">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col">
+                        <h2 class="section-title">Entregáveis iniciais</h2>
+                        <p class="text-muted">Base sólida para iniciar a operação do Assistente Líder.</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="deliverable-card h-100">
+                            <i class="fa-solid fa-diagram-project"></i>
+                            <h3>Documento de arquitetura</h3>
+                            <p>Descrição detalhada de componentes, integrações e governança.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="deliverable-card h-100">
+                            <i class="fa-solid fa-comments"></i>
+                            <h3>Prompt de sistema</h3>
+                            <p>Guidelines de persona, estilo e limites de atuação.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="deliverable-card h-100">
+                            <i class="fa-solid fa-database"></i>
+                            <h3>Base RAG mínima</h3>
+                            <p>Documentos prioritários aprovados e indexados.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="deliverable-card h-100">
+                            <i class="fa-solid fa-gauge"></i>
+                            <h3>Painel administrativo MVP</h3>
+                            <p>Gestão de fontes, respostas padrão e testes A/B.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="deliverable-card h-100">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                            <h3>Testes automatizados</h3>
+                            <p>Conjunto inicial de avaliação objetiva do assistente.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding bg-light" id="proximos-passos">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col">
+                        <h2 class="section-title">Próximos passos imediatos</h2>
+                        <p class="text-muted">Ações prioritárias para dar início ao projeto.</p>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="next-steps-card h-100">
+                            <h3>Fontes RAG</h3>
+                            <p>Identidade visual, políticas comerciais, tabela de preços e FAQs.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="next-steps-card h-100">
+                            <h3>Integrações prioritárias</h3>
+                            <p>ERP, WhatsApp Business e planilhas operacionais.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="next-steps-card h-100">
+                            <h3>Governança</h3>
+                            <p>Selecionar provedores de LLM, hospedagem e responsáveis por curadoria semanal.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" id="appendice">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="appendix-card h-100">
+                            <h3 class="h5">Apêndice A</h3>
+                            <p class="fw-semibold">Exemplo de resposta citando fonte interna</p>
+                            <p class="small">“O kit da Corrida inclui camisa, viseira, garrafa, número de peito e medalha. A inscrição custa R$ 65,00 mais dois quilos de alimentos.”<br><span class="text-muted">Fonte: Documento Kit 2025 v1 – pasta Eventos Corrida Solidária.</span></p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="appendix-card h-100">
+                            <h3 class="h5">Apêndice B</h3>
+                            <p class="fw-semibold">Estrutura mínima de dados para pedidos</p>
+                            <ul class="small list-unstyled mb-0">
+                                <li>Clientes: CNPJ, nome, tabela_precos.</li>
+                                <li>Produtos: SKU, nome, preço, estoque.</li>
+                                <li>Pedidos: id, cliente, itens, total, status, pagamento.</li>
+                                <li>Logs de atendimento: data, canal, assunto, operador, assistente.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="appendix-card h-100">
+                            <h3 class="h5">Apêndice C</h3>
+                            <p class="fw-semibold">Políticas de privacidade e consentimento</p>
+                            <ul class="small list-unstyled mb-0">
+                                <li>Termos claros para uso do assistente.</li>
+                                <li>Opção de não retenção de conversas sensíveis.</li>
+                                <li>Consentimento explícito para uso de dados pessoais.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4">
+        <div class="container text-center">
+            <p class="mb-1">&copy; 2023 Líder Distribuidora PB. Todos os direitos reservados.</p>
+            <p class="small text-muted">Projeto Assistente IA Líder — impulsionando a distribuição com inteligência artificial.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
